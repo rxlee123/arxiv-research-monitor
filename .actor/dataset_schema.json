@@ -1,0 +1,10 @@
+{
+  "actorSpecification":1,
+  "fields": {"type":"object","properties":{
+    "arxivId":{"type":"string"},"versionedId":{"type":"string"},"title":{"type":"string"},"abstract":{"type":"string"},"comment":{"type":"string"},
+    "authors":{"type":"array","items":{"type":"string"}},"primaryCategory":{"type":["string","null"]},"secondaryCategories":{"type":"array","items":{"type":"string"}},
+    "published":{"type":"string"},"updated":{"type":"string"},"abstractUrl":{"type":"string"},"pdfUrl":{"type":"string"},
+    "githubUrls":{"type":"array","items":{"type":"string"}},"huggingFaceUrls":{"type":"array","items":{"type":"string"}},"projectUrls":{"type":"array","items":{"type":"string"}}
+  }},
+  "views":{"overview":{"title":"Papers","transformation":{"fields":["title","published","primaryCategory","abstractUrl","pdfUrl","githubUrls","huggingFaceUrls","projectUrls"]},"display":{"component":"table","properties":{"abstractUrl":{"label":"arXiv","format":"link"},"pdfUrl":{"label":"PDF","format":"link"}}}}}
+}

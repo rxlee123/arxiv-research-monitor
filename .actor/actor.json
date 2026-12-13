@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "arxiv-ai-paper-monitor",
+  "title": "arXiv AI/ML Paper & GitHub Code Monitor",
+  "description": "Track new or revised arXiv papers with authors, abstracts, PDF links, GitHub repositories, Hugging Face resources and project pages.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {"dataset": "./dataset_schema.json"}
+}

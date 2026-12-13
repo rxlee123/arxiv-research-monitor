@@ -1,0 +1,11 @@
+{
+  "title":"arXiv monitor settings", "type":"object", "schemaVersion":1,
+  "properties":{
+    "categories":{"title":"Categories","description":"Match any of 1–20 arXiv category codes, including cross-listings.","type":"array","editor":"stringList","items":{"type":"string"},"default":["cs.AI","cs.LG","cs.CL","cs.MA"]},
+    "query":{"title":"Keyword or phrase","description":"Plain phrase in title or abstract. Leave blank for all papers.","type":"string","editor":"textfield","maxLength":150},
+    "daysBack":{"title":"Days back","description":"Rolling UTC window based on publication or, for update sorting, revision time.","type":"integer","editor":"number","default":7,"minimum":1,"maximum":3650},
+    "maxItems":{"title":"Maximum papers","description":"Stop after saving this many unique papers.","type":"integer","editor":"number","default":50,"minimum":1,"maximum":1000},
+    "onlyWithCodeLinks":{"title":"Require GitHub or Hugging Face","description":"Keep papers with a GitHub repository or Hugging Face link.","type":"boolean","editor":"checkbox","default":false},
+    "sortBy":{"title":"Sort descending by","description":"Order requested from arXiv.","type":"string","editor":"select","enum":["submittedDate","lastUpdatedDate","relevance"],"default":"submittedDate"}
+  }
+}

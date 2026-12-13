@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Papers",
+  "properties": {
+    "papers": {
+      "type": "string",
+      "title": "Matching papers (JSON)",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?format=json&clean=true"
+    }
+  }
+}
