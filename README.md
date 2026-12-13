@@ -34,3 +34,5 @@ Uses the [official arXiv API](https://info.arxiv.org/help/api/index.html) with o
 Use Python 3.12. Install `pip install -r requirements.txt pytest` and run `python -m pytest -q` for offline tests. To run locally, place input JSON in `storage/key_value_stores/default/INPUT.json` and use `python main.py`. Results go to `storage/datasets/default/`. Local and non-PPE runs skip the optional `paper-monitored` event. Only a platform run configured for pay-per-event checks the event budget and charges using a run-and-paper-specific idempotency key before saving. A failed dataset write after charging can leave an incomplete result.
 
 MIT covers the source code. Papers and linked resources retain their own licenses.
+
+Project homepage: https://rxlee123.github.io/
