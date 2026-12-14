@@ -39,4 +39,4 @@ Use Python 3.12. Install `pip install -r requirements.txt pytest` and run `pytho
 
 MIT covers the source code. Papers and linked resources retain their own licenses.
 
-Project homepage: https://rxlee123.github.io/
+[RannyX on Apify](https://apify.com/rannyx) · [Live data monitors](https://rxlee123.github.io/#apify) · [7-in-1 Developer Suite ($49)](https://rxlee3.gumroad.com/l/memccg)
